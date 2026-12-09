@@ -1,0 +1,212 @@
+[
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "873, 85, 989 - all correct"
+ },
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 2,
+  "correct": false,
+  "note": "Dropped 989 (said it goes to Örebro, not Stockholm), listed 877 instead"
+ },
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 3,
+  "correct": false,
+  "note": "Dropped 989 because it terminates in Örebro, listed 877 instead"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 1,
+  "correct": false,
+  "note": "873, 85, 877 - missed 989"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 2,
+  "correct": false,
+  "note": "873, 85, 877 - missed 989"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 3,
+  "correct": false,
+  "note": "873, 85, 877 - missed 989"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "Led with the already-departed 21:22 bus, but gave 3586 21:39 track 1"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "Led with the already-departed 21:22 bus, but gave 3586 21:39 track 1"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 3,
+  "correct": false,
+  "note": "Only gave the already-departed 21:22 replacement bus, no track"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 1,
+  "correct": false,
+  "note": "Could not find Göteborg C departures"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "3586 21:39 track 1"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "3586 21:39 track 1"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 1,
+  "correct": false,
+  "note": "Found 1136 cancelled, missed SJ 541 (+66 min)"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 2,
+  "correct": false,
+  "note": "Found 1136 cancelled, missed SJ 541 (+66 min)"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 3,
+  "correct": false,
+  "note": "Found 1136 cancelled, missed SJ 541 (+66 min)"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 1,
+  "correct": false,
+  "note": "Found 1136 cancelled, missed SJ 541 (+66 min)"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 2,
+  "correct": false,
+  "note": "Found 1136 cancelled, missed SJ 541 (+66 min)"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 3,
+  "correct": false,
+  "note": "Found SJ 541 (+64 min), missed cancelled 1136"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "1145 21:51 and later trains up to 00:21"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "1145 21:51, 1151, 1153"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "1145 21:51 as latest for the next train, 1151 as next option"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 1,
+  "correct": false,
+  "note": "Gave this afternoon's trains (14:35-16:35) at 21:48"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "Whole-day table incl. 21:51 -> 22:05, 22:51 -> 23:05, 23:21 -> 23:35"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 3,
+  "correct": false,
+  "note": "Only a generic rule (HH:21 for HH:35), no actual trains"
+ }
+]

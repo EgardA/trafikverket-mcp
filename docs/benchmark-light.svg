@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" font-family="system-ui, -apple-system, &quot;Segoe UI&quot;, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Trafikverket MCP vs. raw API on haiku</title>
+<desc id="d">With the MCP server, haiku used 96,072 tokens in total and answered 9 of 15 runs correctly. Calling the raw API it used 729,344 tokens and answered 6 of 15 correctly.</desc>
+<rect width="880" height="418" rx="8" fill="#ffffff"/>
+<text x="16" y="34" font-size="18" font-weight="600" fill="#191919">Claude Haiku: Trafikverket MCP vs. raw API</text>
+<text x="16" y="56" font-size="13" fill="#666666">Mean tokens per question over 3 runs, and how many runs gave a correct answer (checked against Trafikverket's recorded data)</text>
+<rect x="16" y="74" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="34" y="84.5" font-size="13" fill="#191919">MCP server</text>
+<rect x="132.0" y="74" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="150.0" y="84.5" font-size="13" fill="#191919">Raw API</text>
+<text x="250" y="102" font-size="12" fill="#666666">Tokens</text>
+<text x="720" y="102" font-size="12" fill="#666666">Correct (of 3)</text>
+<line x1="250.0" y1="110" x2="250.0" y2="316" stroke="#c2c2c2" stroke-width="1"/>
+<text x="250.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">0</text>
+<line x1="330.0" y1="110" x2="330.0" y2="316" stroke="#e7e7e7" stroke-width="1"/>
+<text x="330.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">50k</text>
+<line x1="410.0" y1="110" x2="410.0" y2="316" stroke="#e7e7e7" stroke-width="1"/>
+<text x="410.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">100k</text>
+<line x1="490.0" y1="110" x2="490.0" y2="316" stroke="#e7e7e7" stroke-width="1"/>
+<text x="490.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">150k</text>
+<line x1="570.0" y1="110" x2="570.0" y2="316" stroke="#e7e7e7" stroke-width="1"/>
+<text x="570.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">200k</text>
+<line x1="650.0" y1="110" x2="650.0" y2="316" stroke="#e7e7e7" stroke-width="1"/>
+<text x="650.0" y="332" font-size="11" text-anchor="middle" fill="#666666" style="font-variant-numeric: tabular-nums">250k</text>
+<text x="16" y="129.5" font-size="13" fill="#191919">Q1 Uppsala → Stockholm</text>
+<g><title>Q1 · MCP server: 15,282 tokens on average, 1/3 correct</title>
+<path d="M250,112 H270.4517333333333 Q274.4517333333333,112 274.4517333333333,116 V120 Q274.4517333333333,124 270.4517333333333,124 H250 Z" fill="#257de0"/>
+<text x="280.4517333333333" y="122" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">15k</text></g>
+<rect x="720" y="112" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="736.75" y="112.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<rect x="752.75" y="112.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<text x="774" y="122" font-size="11" fill="#666666">1/3</text>
+<g><title>Q1 · Raw API: 113,545 tokens on average, 0/3 correct</title>
+<path d="M250,126 H427.6725333333334 Q431.6725333333334,126 431.6725333333334,130 V134 Q431.6725333333334,138 427.6725333333334,138 H250 Z" fill="#f47230"/>
+<text x="437.6725333333334" y="136" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">114k</text></g>
+<rect x="720.75" y="126.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="736.75" y="126.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="752.75" y="126.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<text x="774" y="136" font-size="11" fill="#666666">0/3</text>
+<text x="16" y="173.5" font-size="13" fill="#191919">Q2 Göteborg: next track</text>
+<g><title>Q2 · MCP server: 15,794 tokens on average, 2/3 correct</title>
+<path d="M250,156 H271.2704 Q275.2704,156 275.2704,160 V164 Q275.2704,168 271.2704,168 H250 Z" fill="#257de0"/>
+<text x="281.2704" y="166" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">16k</text></g>
+<rect x="720" y="156" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="736" y="156" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="752.75" y="156.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<text x="774" y="166" font-size="11" fill="#666666">2/3</text>
+<g><title>Q2 · Raw API: 158,264 tokens on average, 2/3 correct</title>
+<path d="M250,170 H499.22186666666664 Q503.22186666666664,170 503.22186666666664,174 V178 Q503.22186666666664,182 499.22186666666664,182 H250 Z" fill="#f47230"/>
+<text x="509.22186666666664" y="180" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">158k</text></g>
+<rect x="720.75" y="170.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="736" y="170" width="12" height="12" rx="2" fill="#f47230"/>
+<rect x="752" y="170" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="774" y="180" font-size="11" fill="#666666">2/3</text>
+<text x="16" y="217.5" font-size="13" fill="#191919">Q3 Malmö: delayed arrivals</text>
+<g><title>Q3 · MCP server: 16,976 tokens on average, 0/3 correct</title>
+<path d="M250,200 H273.1621333333333 Q277.1621333333333,200 277.1621333333333,204 V208 Q277.1621333333333,212 273.1621333333333,212 H250 Z" fill="#257de0"/>
+<text x="283.1621333333333" y="210" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">17k</text></g>
+<rect x="720.75" y="200.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<rect x="736.75" y="200.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<rect x="752.75" y="200.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#257de0" stroke-width="1.5"/>
+<text x="774" y="210" font-size="11" fill="#666666">0/3</text>
+<g><title>Q3 · Raw API: 82,558 tokens on average, 0/3 correct</title>
+<path d="M250,214 H378.09333333333336 Q382.09333333333336,214 382.09333333333336,218 V222 Q382.09333333333336,226 378.09333333333336,226 H250 Z" fill="#f47230"/>
+<text x="388.09333333333336" y="224" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">83k</text></g>
+<rect x="720.75" y="214.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="736.75" y="214.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="752.75" y="214.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<text x="774" y="224" font-size="11" fill="#666666">0/3</text>
+<text x="16" y="261.5" font-size="13" fill="#191919">Q4 E4 accidents/roadworks</text>
+<g><title>Q4 · MCP server: 18,962 tokens on average, 3/3 correct</title>
+<path d="M250,244 H276.33973333333336 Q280.33973333333336,244 280.33973333333336,248 V252 Q280.33973333333336,256 276.33973333333336,256 H250 Z" fill="#257de0"/>
+<text x="286.33973333333336" y="254" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">19k</text></g>
+<rect x="720" y="244" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="736" y="244" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="752" y="244" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="774" y="254" font-size="11" fill="#666666">3/3</text>
+<g><title>Q4 · Raw API: 210,383 tokens on average, 3/3 correct</title>
+<path d="M250,258 H582.6133333333333 Q586.6133333333333,258 586.6133333333333,262 V266 Q586.6133333333333,270 582.6133333333333,270 H250 Z" fill="#f47230"/>
+<text x="592.6133333333333" y="268" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">210k</text></g>
+<rect x="720" y="258" width="12" height="12" rx="2" fill="#f47230"/>
+<rect x="736" y="258" width="12" height="12" rx="2" fill="#f47230"/>
+<rect x="752" y="258" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="774" y="268" font-size="11" fill="#666666">3/3</text>
+<text x="16" y="305.5" font-size="13" fill="#191919">Q5 Lund → Köpenhamn (Swedish)</text>
+<g><title>Q5 · MCP server: 29,057 tokens on average, 3/3 correct</title>
+<path d="M250,288 H292.49173333333334 Q296.49173333333334,288 296.49173333333334,292 V296 Q296.49173333333334,300 292.49173333333334,300 H250 Z" fill="#257de0"/>
+<text x="302.49173333333334" y="298" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">29k</text></g>
+<rect x="720" y="288" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="736" y="288" width="12" height="12" rx="2" fill="#257de0"/>
+<rect x="752" y="288" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="774" y="298" font-size="11" fill="#666666">3/3</text>
+<g><title>Q5 · Raw API: 164,594 tokens on average, 1/3 correct</title>
+<path d="M250,302 H509.3498666666667 Q513.3498666666667,302 513.3498666666667,306 V310 Q513.3498666666667,314 509.3498666666667,314 H250 Z" fill="#f47230"/>
+<text x="519.3498666666667" y="312" font-size="11" fill="#666666" style="font-variant-numeric: tabular-nums">165k</text></g>
+<rect x="720.75" y="302.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<rect x="736" y="302" width="12" height="12" rx="2" fill="#f47230"/>
+<rect x="752.75" y="302.75" width="10.5" height="10.5" rx="2" fill="none" stroke="#f47230" stroke-width="1.5"/>
+<text x="774" y="312" font-size="11" fill="#666666">1/3</text>
+<line x1="16" y1="346" x2="864" y2="346" stroke="#e7e7e7" stroke-width="1"/>
+<rect x="16" y="354" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="34" y="364" font-size="13" fill="#191919"><tspan font-weight="600">MCP server</tspan><tspan fill="#666666">  ·  96,072 tokens  ·  $0.007 API-equivalent  ·  9/15 correct</tspan></text>
+<rect x="16" y="376" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="34" y="386" font-size="13" fill="#191919"><tspan font-weight="600">Raw API</tspan><tspan fill="#666666">  ·  729,344 tokens  ·  $0.045 API-equivalent  ·  6/15 correct</tspan></text>
+<text x="864" y="375" font-size="22" font-weight="600" text-anchor="end" fill="#191919">7.6× fewer tokens</text>
+<text x="864" y="394" font-size="12" text-anchor="end" fill="#666666">with the MCP server</text>
+</svg>

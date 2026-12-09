@@ -32,9 +32,14 @@ class Schema:
 
 # Check these against Trafikverket's docs when upgrading.
 SCHEMAS = {
-    "TrainAnnouncement": Schema("1.9"),
+    "TrainAnnouncement": Schema("2.0", namespace="rail.trafficinfo"),
     "TrainStation": Schema("1.5", namespace="rail.infrastructure"),
+    "TrainStationMessage": Schema("1.0", namespace="rail.trafficinfo"),
+    "OperativeEvent": Schema("1.0", namespace="ols.open"),
+    "ReplacementTraffic": Schema("1.0", namespace="jbs"),
     "Situation": Schema("1.6", namespace="road.trafficinfo"),
+    "RoadCondition": Schema("1.3", namespace="road.trafficinfo"),
+    "WeatherMeasurepoint": Schema("2.1", namespace="road.weatherinfo"),
 }
 
 
@@ -57,11 +62,31 @@ class Filter:
         return f"<{self.operator} name={quoteattr(self.field)} value={quoteattr(self.value)} />"
 
 
+@dataclass(frozen=True)
+class AnyOf:
+    """Matches when at least one of its filters does, e.g. any of several train numbers."""
+
+    filters: tuple[Filter, ...]
+
+    def to_xml(self) -> str:
+        return "<OR>" + "".join(f.to_xml() for f in self.filters) + "</OR>"
+
+
+def dateadd(hours: int) -> str:
+    """A time relative to now, in the API's TimeSpan syntax: 2 -> '$dateadd(02:00:00)',
+    30 -> '$dateadd(1.06:00:00)', -12 -> '$dateadd(-12:00:00)'."""
+    sign = "-" if hours < 0 else ""
+    days, hours = divmod(abs(hours), 24)
+    span = f"{days}.{hours:02d}:00:00" if days else f"{hours:02d}:00:00"
+    return f"$dateadd({sign}{span})"
+
+
 def build_request(
     api_key: str,
     objecttype: str,
-    filters: list[Filter] | None = None,
+    filters: list[Filter | AnyOf] | None = None,
     include: list[str] | None = None,
+    exclude: list[str] | None = None,
     limit: int | None = None,
     orderby: str | None = None,
 ) -> str:
@@ -84,6 +109,8 @@ def build_request(
         body += f"<FILTER><AND>{conditions}</AND></FILTER>"
     for field in include or []:
         body += f"<INCLUDE>{field}</INCLUDE>"
+    for field in exclude or []:
+        body += f"<EXCLUDE>{field}</EXCLUDE>"
 
     login = f"<LOGIN authenticationkey={quoteattr(api_key)} />"
     return f"<REQUEST>{login}<QUERY {attributes}>{body}</QUERY></REQUEST>"

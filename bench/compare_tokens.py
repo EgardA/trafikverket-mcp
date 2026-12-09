@@ -234,7 +234,7 @@ def main() -> None:
                 for mode in args.modes:
                     print(f"Q{q} {mode} run {run} ...", end=" ", flush=True)
                     r = run_one(mode, QUESTIONS[q - 1], args.model, config_path, workdir, api_key)
-                    r.update(q=q, mode=mode, run=run)
+                    r.update(q=q, mode=mode, run=run, model=args.model, question=QUESTIONS[q - 1])
                     results.append(r)
                     status = "ERROR" if r["error"] else "ok"
                     print(f"{status}: {r['total']:,} tokens, ${r['cost_usd']:.4f}, {r['turns']} turns")
