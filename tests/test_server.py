@@ -90,7 +90,8 @@ async def test_departures_resolve_names_and_delays(server, requests_seen):
     assert not is_error
     assert result["signature"] == "Cst"
     assert result["trains"] == [{
-        "train": "421", "product": "SJ Snabbtåg", "to": ["Göteborg Central"],
+        "train_number": "421", "product": "SJ Snabbtåg",
+        "destination": ["Göteborg Central"], "origin": None,
         "scheduled": "10:05", "expected": "10:17", "delay_minutes": 12,
         "track": "14", "canceled": False, "notices": ["Signalfel"],
     }]
