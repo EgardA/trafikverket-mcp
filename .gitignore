@@ -12,3 +12,25 @@ wheels/
 # Local environment variables (secrets)
 .env
 .env.*
+!.env.example
+
+# Tool caches and coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Benchmark output
+bench/results/

@@ -34,7 +34,7 @@ class Schema:
 SCHEMAS = {
     "TrainAnnouncement": Schema("1.9"),
     "TrainStation": Schema("1.5", namespace="rail.infrastructure"),
-    "Situation": Schema("1.5"),
+    "Situation": Schema("1.6", namespace="road.trafficinfo"),
 }
 
 
