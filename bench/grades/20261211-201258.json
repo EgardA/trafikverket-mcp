@@ -1,0 +1,212 @@
+[
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 1,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 1,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "977 20:08 (via Stockholm C), 869 20:37, 287 20:50; none delayed"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "3280 track 9, expected 20:05 (left 20:06)"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "3280 track 9, expected 20:05 (left 20:06)"
+ },
+ {
+  "q": 2,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "3280 track 9, expected 20:05 (left 20:06)"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "3280 track 9, expected 20:05 (left 20:06)"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 2,
+  "correct": false,
+  "note": "Said next is 20:10 (398 track 8 / 13181 track 15); 3280 on track 9 had not left yet"
+ },
+ {
+  "q": 2,
+  "mode": "raw",
+  "run": 3,
+  "correct": false,
+  "note": "Said next is 20:10 (398 track 8 / 13181 track 15); 3280 on track 9 had not left yet"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "All delayed: 1129, 1285, 1730, 1783, 1780, 541; also cancelled 1282 (19:52)"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "All delayed: 1129, 1285, 1730, 1783, 1780, 541; also cancelled 1282 (19:52)"
+ },
+ {
+  "q": 3,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "All delayed: 1129, 1285, 1730, 1783, 1780, 541; also cancelled 1282 (19:52)"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "All delayed: 1129, 1285, 1730, 1783, 1780, 541"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "All delayed: 1129, 1285, 1730, 1783, 1780, 541"
+ },
+ {
+  "q": 3,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "1730, 1783, 541 and 1780 (cancelled by then); left out 1129 and 1285, under 5 min late"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 4,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "No accidents, roadworks listed"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 1,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 2,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ },
+ {
+  "q": 5,
+  "mode": "mcp",
+  "run": 3,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 1,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 2,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ },
+ {
+  "q": 5,
+  "mode": "raw",
+  "run": 3,
+  "correct": true,
+  "note": "1133 Lund 20:21 track 1 -> Malmö C 20:35, same train, later options listed"
+ }
+]

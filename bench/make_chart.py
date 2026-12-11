@@ -1,10 +1,13 @@
 """Draw the benchmark chart for the README: tokens and correctness, MCP vs. raw API.
 
-    uv run python bench/make_chart.py bench/results/<run>.json bench/grades/<run>.json
+    uv run python bench/make_chart.py bench/results/<run>.json bench/grades/<run>.json [axis-max]
+
+Give the same axis-max (in tokens, e.g. 250000) to charts that are shown side by side,
+so equal bar lengths mean equal token counts across them.
 
 The grades file is written by hand after checking each answer against Trafikverket's
-recorded data (see bench/README.md). Writes docs/benchmark-light.svg and
-docs/benchmark-dark.svg, and prints a Markdown table to paste under the chart.
+recorded data, one entry per answer with the reason. Writes docs/benchmark-<model>-light.svg
+and docs/benchmark-<model>-dark.svg, and prints a Markdown table to paste under the chart.
 """
 
 from __future__ import annotations
@@ -83,11 +86,11 @@ def bar(x: float, y: float, w: float, h: float, color: str) -> str:
             f'Q{x + w},{y + h} {x + w - r},{y + h} H{x} Z" fill="{color}"/>')
 
 
-def svg(theme: str, model: str, questions: list[int], stats: dict) -> str:
+def svg(theme: str, model: str, questions: list[int], stats: dict, axis_max: int | None) -> str:
     c = THEMES[theme]
     row_h = 2 * BAR_H + PAIR_GAP
     plot_h = len(questions) * row_h + (len(questions) - 1) * ROW_GAP
-    ticks = nice_ticks(max(s["tokens"] for s in stats.values()))
+    ticks = nice_ticks(max([axis_max or 0, *(s["tokens"] for s in stats.values())]))
     scale = BAR_W / ticks[-1]
     totals = {m: sum(stats[(q, m)]["tokens"] for q in questions) for m, _ in MODES}
     correct = {m: sum(sum(stats[(q, m)]["correct"]) for q in questions) for m, _ in MODES}
@@ -195,12 +198,14 @@ def table(questions: list[int], stats: dict) -> str:
 
 
 def main() -> None:
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
     model, questions, stats = load(sys.argv[1], sys.argv[2])
+    axis_max = int(sys.argv[3]) if len(sys.argv) == 4 else None
     DOCS.mkdir(exist_ok=True)
     for theme in THEMES:
-        (DOCS / f"benchmark-{theme}.svg").write_text(svg(theme, model, questions, stats), encoding="utf-8")
+        path = DOCS / f"benchmark-{model}-{theme}.svg"
+        path.write_text(svg(theme, model, questions, stats, axis_max), encoding="utf-8")
     sys.stdout.reconfigure(encoding="utf-8")
     print(table(questions, stats))
 
